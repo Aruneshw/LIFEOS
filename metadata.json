@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Capacity Pulse",
+  "description": "Calculate Productivity, Burnout, and Event Value Scores, and get advice with a High-Thinking Gemini AI Counselor.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
